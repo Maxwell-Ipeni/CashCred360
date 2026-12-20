@@ -1,4 +1,4 @@
-# CashCred360
+# CashCred360.
 
 SME Cashflow & Credit Health Assistant is a banking-aligned web app for monitoring SME income, expenses, receivables, loan obligations, repayment capacity, credit health, alerts, reports, and recommendations.
 
