@@ -18,13 +18,13 @@ SME Cashflow & Credit Health Assistant is a banking-aligned web app for monitori
 
 Start XAMPP MySQL from the XAMPP control panel or terminal:
 
-```bash
+```bash...
 sudo /opt/lampp/lampp startmysql
 ```
 
 Create the database:
 
-```bash
+```bash...
 /opt/lampp/bin/mysql -uroot -e "CREATE DATABASE IF NOT EXISTS cashcred360 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
 ```
 
